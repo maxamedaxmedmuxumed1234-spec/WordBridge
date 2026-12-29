@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordBridge</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f4ff;
+            text-align: center;
+            padding: 30px;
+        }
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            max-width: 450px;
+            margin: auto;
+        }
+        input, button {
+            padding: 12px;
+            margin: 8px;
+            width: 85%;
+            border-radius: 8px;
+        }
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🌍 WordBridge</h1>
+        <p>Learn English, Somali and Arabic.</p>
+
+        <input id="word" placeholder="Enter an English word">
+
+        <button onclick="translateWord()">Learn Word</button>
+
+        <h3 id="result"></h3>
+    </div>
+
+    <script>
+        function translateWord() {
+            let word = document.getElementById("word").value;
+            document.getElementById("result").innerText =
+                "Your new word: " + word;
+        }
+    </script>
+</body>
+</html>
